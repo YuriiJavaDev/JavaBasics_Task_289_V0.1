@@ -8,7 +8,7 @@
 
 ```java
 // Zoo Simulator: Demonstration of Inheritance and Method Overriding
-public class Solution {
+public class ZooLauncherApp {
     
 public static void main(String[] args) {
     // Create a dog and ask it to sound
