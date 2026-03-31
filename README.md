@@ -33,6 +33,8 @@ Project Structure:
     │                 ├── Animal.java
     │                 ├── Dog.java
     │                 └── ZooLauncherApp.java
+    ├── TASK.md
+    ├── THEORY.md    
     └── README.md
 
 Code
